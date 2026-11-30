@@ -11,4 +11,4 @@ redirect_from:
 
 You can download a PDF copy of my CV [here](/files/pdf/CV_Akem.pdf).
 
-[Last updated: 01/05/2026]
+[Last updated: 30/11/2026]

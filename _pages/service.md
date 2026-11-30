@@ -5,6 +5,10 @@ title: "Professional Service"
 
 ### 📋 Conference Organization & Program Committees
 
+#### 2027
+- TPC Member: PAM 2027
+- Web Chair: IEEE HPSR 2027
+
 #### 2026
 - TPC Member: ACM ATC 2026
 - TPC Member: IEEE ICNP 2026
