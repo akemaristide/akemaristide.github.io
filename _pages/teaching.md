@@ -7,7 +7,7 @@ title: "Teaching"
 - **COMP1312: Programming I** *(Lecturer, First Semester 2026–2027)*  
   📚 [Description](https://www.southampton.ac.uk/courses/2026-27/modules/comp1312)
 
-- **BIOM1006: Algorithms and Data** *(Lecturer, Second Semester 2026–2027)*  
+- **BIOM2006: Algorithms and Data** *(Lecturer, Second Semester 2026–2027)*  
   📚 [Description](https://www.southampton.ac.uk/courses/2026-27/modules/biom2006)
 
 - **ELEC1028: TT Personal Tutorial** *(Personal Academic Tutor, 2026/2027)*  
